@@ -1,0 +1,3 @@
+# Arquivo __init__.py para tornar config um pacote Python
+# Permite importar módulos desta pasta como: from config.settings import ...
+

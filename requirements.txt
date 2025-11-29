@@ -1,0 +1,9 @@
+gradio
+python-dotenv
+fastf1
+requests
+pandas
+numpy
+google-generativeai
+pytest
+pytest-cov
